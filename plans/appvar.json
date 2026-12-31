@@ -1,0 +1,9 @@
+[
+ {"name":"control","opts":{"sitekey":"0x4AAAAAAEGVj8YTIpT6xZKj","action":"turnstile-spin-v2","theme":"light"},"wait":50},
+ {"name":"noaction","opts":{"sitekey":"0x4AAAAAAEGVj8YTIpT6xZKj","theme":"light"},"wait":50},
+ {"name":"action_empty","opts":{"sitekey":"0x4AAAAAAEGVj8YTIpT6xZKj","action":"","theme":"light"},"wait":50},
+ {"name":"action_cdata","opts":{"sitekey":"0x4AAAAAAEGVj8YTIpT6xZKj","action":"turnstile-spin-v2","cData":"amlcripto","theme":"light"},"wait":50},
+ {"name":"appearance_always","opts":{"sitekey":"0x4AAAAAAEGVj8YTIpT6xZKj","action":"turnstile-spin-v2","appearance":"always","theme":"light"},"wait":50},
+ {"name":"appearance_interaction_only","opts":{"sitekey":"0x4AAAAAAEGVj8YTIpT6xZKj","action":"turnstile-spin-v2","appearance":"interaction-only","theme":"light"},"wait":50},
+ {"name":"execution_execute","opts":{"sitekey":"0x4AAAAAAEGVj8YTIpT6xZKj","action":"turnstile-spin-v2","execution":"execute","theme":"light"},"exec":true,"wait":50}
+]
