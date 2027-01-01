@@ -1,4 +1,0 @@
-[
- {"name":"action","opts":{"sitekey":"0x4AAAAAAEGVj8YTIpT6xZKj","action":"turnstile-spin-v2","theme":"light"},"wait":70},
- {"name":"noaction","opts":{"sitekey":"0x4AAAAAAEGVj8YTIpT6xZKj","theme":"light"},"wait":70}
-]
